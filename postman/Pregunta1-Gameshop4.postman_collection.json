@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "Pregunta 1 - Gameshop4",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar juegos",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Obtener juego",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/orders/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "orders",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear juego",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Minecraft\",\n  \"precio\": 99.9,\n  \"genero\": {\n    \"idgenero\": 1\n  },\n  \"plataforma\": {\n    \"idplataforma\": 1\n  },\n  \"editora\": {\n    \"ideditora\": 1\n  },\n  \"distribuidora\": {\n    \"iddistribuidora\": 1\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Actualizar juego",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"idjuego\": 1,\n  \"nombre\": \"Minecraft Deluxe\",\n  \"precio\": 119.9,\n  \"genero\": {\n    \"idgenero\": 1\n  },\n  \"plataforma\": {\n    \"idplataforma\": 1\n  },\n  \"editora\": {\n    \"ideditora\": 1\n  },\n  \"distribuidora\": {\n    \"iddistribuidora\": 1\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      }
+    }
+  ]
+}
